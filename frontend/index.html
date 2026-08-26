@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cloud deploy hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+,<body>
+    <header>
+        <div class="logo">cloud deploy hub</div>
+        <div class="status" id="api-status">
+    <span></span> Checking API...
+</div>
+    </header>
+    <div class="layout">
+        <aside>
+            <nav>
+                <a class="active">Dashboard</a>
+                <a>projects</a>
+                <a>Deployment</a>
+                <a>Monitoring</a>
+                <a>setting</a>
+            </nav>
+        </aside>
+
+        <main>
+            <h1>cloud infrastructure Dashboard</h1>
+            <p class="subtitle">
+                monitor your application and deployment.
+            </p>
+
+            <section class="cards">
+                <div class="card">
+                    <h3>projects</h3>
+                    <strong>3</strong>
+                </div>
+
+                <div class="card">
+                    <h3>deployments</h3>
+                    <strong>12</strong>
+                </div>
+
+                <div class="card">
+                    <h3>failed</h3>
+                    <strong>2</strong>
+                </div>
+            </section>
+
+            <section class="deployment">
+                <h2>recent deployment</h2>
+
+                <div class="deployment">
+                    <div>
+                        <strong>Api-Service</strong>
+                        <small>production</small>
+                    
+                    </div>
+
+                    <span class="sucess">.Sucess</span>
+                </div>
+
+                <div class="deployment">
+                    <div>
+                        <strong>frontend</strong>
+                        <small>production</small>
+                    </div>
+                    <span class="sucess">.Sucess</span>
+                </div>
+
+                <div class="deployment">
+                    <div>
+                        <strong>Backend</strong>
+                        <small>product</small>
+                    </div>
+                    <span class="failed">.Failed</span>
+                </div>
+            </section>
+                      
+
+            <section class="projects-section">
+                <h2>My Projects</h2>
+                <div id="projects-container"></div>
+            </section>
+
+        </main>
+ 
+    
+
+    </div>
+    <script src="script.js"></script>
+            </main>
+    </div>
+
+    <script src="script.js"></script>
+
+
+</body>
+</html>
